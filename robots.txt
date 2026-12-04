@@ -1,0 +1,3 @@
+# Allow crawlers to read the noindex directive; this file is not access control.
+User-agent: *
+Disallow:
